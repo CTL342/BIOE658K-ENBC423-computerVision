@@ -1,0 +1,5 @@
+Target Sparsity (%),Overall Weight Sparsity (%),Active Params (M),Pre-Tune Top-1 Acc (%),Post-Tune Top-1 Acc (%),Inference Latency (ms)
+0,0.0,2.682,99.21,99.21,8.51
+20,7.26,2.488,11.06,97.71,8.61
+40,13.64,2.316,9.94,89.61,8.68
+60,20.87,2.123,10.17,85.89,8.67
